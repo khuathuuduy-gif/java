@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập JavaScript - Update Image</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="image">
+        Di chuột qua một hình ảnh bên dưới để hiển thị ở đây.
+    </div>
+
+    <div class="thumbnails">
+        <img class="preview" 
+             alt="Vịnh Hạ Long" 
+             src="https://images.unsplash.com/photo-1559592442-7e18259f63ed?w=300" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()">
+
+        <img class="preview" 
+             alt="Ruộng bậc thang" 
+             src="https://images.unsplash.com/photo-1506102383123-c8ef1e872756?w=300" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()">
+
+        <img class="preview" 
+             alt="Phố cổ Hội An" 
+             src="https://images.unsplash.com/photo-1599708153386-62e2d3663116?w=300" 
+             onmouseover="upDate(this)" 
+             onmouseout="unDo()">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
